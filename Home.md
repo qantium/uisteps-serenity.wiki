@@ -1,1 +1,1 @@
-Welcome to the uisteps-serenity wiki!
+UISteps-serenity designed for easy start and more comfortable using of test framework [Serenity BDD](http://www.thucydides.info/docs/serenity/)
