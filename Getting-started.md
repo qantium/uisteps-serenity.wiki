@@ -1,4 +1,4 @@
-### 1. Build project from serenity-bdd maven archetype
+### Build project from serenity-bdd maven archetype
 Create maven projet from **serenity-junit-archetype** or **serenity-jbehave-archetype** and add to your project pom.xml:
 ##### To the repositories section 
 ```
