@@ -16,7 +16,7 @@ Create maven projet from **serenity-junit-archetype** or **serenity-jbehave-arch
 <dependency>
     <groupId>com.qantium</groupId>
     <artifactId>uisteps-serenity</artifactId>
-    <version>1.11</version>
+    <version>1.12</version>
 </dependency>
 ```
 ##### Example of pom.xml
@@ -90,7 +90,7 @@ Create maven projet from **serenity-junit-archetype** or **serenity-jbehave-arch
         <dependency>
             <groupId>com.qantium</groupId>
             <artifactId>uisteps-serenity</artifactId>
-            <version>1.11</version>
+            <version>1.12</version>
         </dependency>
     </dependencies>
     <build>
