@@ -65,16 +65,6 @@ Create maven projet from **serenity-junit-archetype** or **serenity-jbehave-arch
             <artifactId>uisteps-serenity</artifactId>
             <version>2.6</version>
         </dependency>
-        <dependency>
-            <groupId>com.jcraft</groupId>
-            <artifactId>jsch</artifactId>
-            <version>0.1.53</version>
-        </dependency>
-        <dependency>
-            <groupId>org.mongodb</groupId>
-            <artifactId>mongo-java-driver</artifactId>
-            <version>2.13.3</version>
-        </dependency>
     </dependencies>
     
     <build>
